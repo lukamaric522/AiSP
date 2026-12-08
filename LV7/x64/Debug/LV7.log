@@ -1,0 +1,3 @@
+﻿  Source.c
+C:\Users\student\Desktop\Luka Marić\LV7\Source.c(195,11): warning C4244: 'function': conversion from 'time_t' to 'unsigned int', possible loss of data
+  LV7.vcxproj -> C:\Users\student\Desktop\Luka Marić\LV7\x64\Debug\LV7.exe
